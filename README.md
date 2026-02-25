@@ -10,7 +10,7 @@ Hey everyone! I am an Aspiring Android Developer, passionate about building high
 
 | Category          | Details                                                                 |
 |-------------------|-------------------------------------------------------------------------|
-| **Languages**     | C/C++, Kotlin, Java (Basic)                                             |
+| **Languages**     | C/C++, Kotlin, Java                                                     |
 | **Tools & Frameworks**    | Jetpack Compose, Firebase, Android Studio, IntelliJ IDEA                |
 | **Databases**     | RoomDB, Firestore, MongoDB (Basic), Oracle (Basic)                      |
 | **Version Control**| Git, GitHub                                                             |
@@ -30,7 +30,7 @@ Hey everyone! I am an Aspiring Android Developer, passionate about building high
 
 | Project | Tech Stack | Highlights |
 |--------|------------|-----------|
-| [**QuizTime**](https://github.com/jatinkabra7/QuizTime) | Kotlin, Jetpack Compose, Ktor, RoomDB, MongoDB Atlas, AWS | • Custom backend with Ktor & MongoDB Atlas<br>• 10+ RESTful APIs for dynamic quizzes & real-time scoring<br>• Deployed on AWS Elastic Beanstalk<br>• MVVM with Clean Architecture |
+| [**QuizTime**](https://github.com/jatinkabra7/QuizTime) | Kotlin, Jetpack Compose, Ktor, RoomDB, MongoDB Atlas, AWS | • Custom backend with Ktor & MongoDB Atlas<br>• 10+ RESTful APIs for dynamic quizzes & real-time scoring<br>• Deployed on AWS Elastic Beanstalk<br>• MVI with Clean Architecture |
 | [**Cash Control**](https://github.com/jatinkabra7/cashcontrol) [Play Store](https://play.google.com/store/apps/details?id=com.jk.cashcontrol) | Kotlin, Jetpack Compose, Firebase, Gemini API | • Published expense tracker with real-time stats<br>• Integrated AdMob ads & Firebase Crashlytics<br>• Google login, AI summaries, daily/monthly/yearly stats |
-| [**Chat App**](https://github.com/jatinkabra7/ChatApp) [APK](https://drive.google.com/drive/folders/1v25Tkt0BvhdM2_kfqUIy4-qIMYeriwLB?usp=sharing) | Kotlin, Jetpack Compose, Firebase | • 1-to-1 chat like WhatsApp/Telegram<br>• OTP-based login, text/image/voice messages<br>• Bulk message deletion, runtime permissions<br>• MVVM with Clean Architecture |
+| [**Chat App**](https://github.com/jatinkabra7/ChatApp) [APK](https://drive.google.com/drive/folders/1v25Tkt0BvhdM2_kfqUIy4-qIMYeriwLB?usp=sharing) | Kotlin, Jetpack Compose, Firebase | • 1-to-1 chat like WhatsApp/Telegram<br>• OTP-based login, text/image/voice messages<br>• Bulk message deletion, runtime permissions<br>• MVI with Clean Architecture |
 
